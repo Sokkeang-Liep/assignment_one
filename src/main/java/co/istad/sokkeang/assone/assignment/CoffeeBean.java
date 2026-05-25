@@ -1,21 +1,24 @@
 package co.istad.sokkeang.assone.assignment;
-
-import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
 import org.springframework.context.annotation.Scope;
 import org.springframework.stereotype.Component;
 
+import java.util.UUID;
+
 @Component
-@Scope("prototype")
-@NoArgsConstructor
 @Setter
 @Getter
 
-public class Coffee {
-    String code;
-    String name;
-    double price;
-    boolean isAvailable;
+public class CoffeeBean {
+    private String code;
+    private String name;
+    private double price;
+    private boolean isAvailable;
+
+   public CoffeeBean(){
+       this.code = UUID.randomUUID().toString().substring(0, 8);
+   }
 }
+

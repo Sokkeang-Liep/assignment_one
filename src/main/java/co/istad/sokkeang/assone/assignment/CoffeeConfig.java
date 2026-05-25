@@ -7,7 +7,7 @@ import java.util.ArrayList;
 @Configuration
 public class CoffeeConfig {
 
-    @Bean (name= "cappuccino")
+    @Bean
     public CoffeeBean coffee1(){
         CoffeeBean coffeeBean = new CoffeeBean();
         coffeeBean.setName("Cappuccino");
@@ -16,7 +16,7 @@ public class CoffeeConfig {
         return coffeeBean;
     }
 
-    @Bean (name= "greenTea")
+    @Bean
     public CoffeeBean coffee2(){
         CoffeeBean coffeeBean = new CoffeeBean();
         coffeeBean.setName("Green Tea");
@@ -25,7 +25,7 @@ public class CoffeeConfig {
         return coffeeBean;
     }
 
-    @Bean (name= "hotCoffee")
+    @Bean
     public CoffeeBean coffee3(){
         CoffeeBean coffeeBean = new CoffeeBean();
         coffeeBean.setName("Hot Coffee");

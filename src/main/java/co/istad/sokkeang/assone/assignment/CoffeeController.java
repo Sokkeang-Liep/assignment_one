@@ -12,14 +12,17 @@ import java.util.ArrayList;
 @RestController
 public class CoffeeController {
 
-    private final ArrayList<CoffeeBean> coffeeBeanList;
+    private final CoffeeConfig coffeeConfig;
 
-    public CoffeeController(ArrayList<CoffeeBean> coffeeBeanList) {
-        this.coffeeBeanList = coffeeBeanList;
+    public CoffeeController(CoffeeConfig config){
+        this.coffeeConfig = config;
     }
-    
+
+
+
+
     @GetMapping("/api/coffees")
     public ArrayList<CoffeeBean> getCoffee() {
-        return coffeeBeanList;
+        return coffeeConfig.coffeeList();
     }
 }
